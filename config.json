@@ -1,0 +1,17 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "node",
+  "upstream": {
+    "repository": "crazy-max/ghaction-setup-containerd",
+    "synced_tag": "v3.2.0",
+    "synced_commit": "b1962824078138dddccdf925db7402a9428c4aca",
+    "archived": true
+  },
+  "build": {
+    "package_manager": "yarn@3.6.3",
+    "node_version": "24",
+    "script": "build"
+  }
+}
